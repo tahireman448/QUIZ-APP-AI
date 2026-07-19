@@ -1,0 +1,803 @@
+const quizData = [
+{
+    question: "What does HTML stand for?",
+    a: "Hyper Text Markup Language",
+    b: "Home Tool Markup Language",
+    c: "Hyper Transfer Machine Language",
+    d: "Hyper Text Machine Language",
+    correct: "a"
+},
+{
+    question: "Which language is used for styling web pages?",
+    a: "HTML",
+    b: "CSS",
+    c: "Java",
+    d: "Python",
+    correct: "b"
+},
+{
+    question: "Which language is used for web interactivity?",
+    a: "CSS",
+    b: "HTML",
+    c: "JavaScript",
+    d: "SQL",
+    correct: "c"
+},
+{
+    question: "Which tag is used for a paragraph?",
+    a: "<div>",
+    b: "<p>",
+    c: "<h1>",
+    d: "<span>",
+    correct: "b"
+},
+{
+    question: "Which company developed JavaScript?",
+    a: "Microsoft",
+    b: "Google",
+    c: "Netscape",
+    d: "Apple",
+    correct: "c"
+},
+{
+    question: "Which symbol is used for IDs in CSS?",
+    a: ".",
+    b: "#",
+    c: "*",
+    d: "&",
+    correct: "b"
+},
+{
+    question: "Which method prints to the console?",
+    a: "console.print()",
+    b: "print()",
+    c: "console.log()",
+    d: "log.console()",
+    correct: "c"
+},
+{
+    question: "What does CSS stand for?",
+    a: "Creative Style Sheets",
+    b: "Computer Style Sheets",
+    c: "Cascading Style Sheets",
+    d: "Colorful Style Sheets",
+    correct: "c"
+},
+{
+    question: "Which HTML tag creates a link?",
+    a: "<a>",
+    b: "<link>",
+    c: "<href>",
+    d: "<url>",
+    correct: "a"
+},
+{
+    question: "Which keyword declares a variable in JavaScript?",
+    a: "var",
+    b: "let",
+    c: "const",
+    d: "All of these",
+    correct: "d"
+},
+{
+    question: "Which property changes text color in CSS?",
+    a: "font-color",
+    b: "color",
+    c: "text-color",
+    d: "background-color",
+    correct: "b"
+},
+{
+    question: "Which HTML tag inserts an image?",
+    a: "<img>",
+    b: "<image>",
+    c: "<picture>",
+    d: "<src>",
+    correct: "a"
+},
+{
+    question: "Which operator checks equality in JS?",
+    a: "=",
+    b: "==",
+    c: ":=",
+    d: "=>",
+    correct: "b"
+},
+{
+    question: "Which CSS property controls font size?",
+    a: "text-size",
+    b: "font-style",
+    c: "font-size",
+    d: "size",
+    correct: "c"
+},
+{
+    question: "How do you write a comment in JS?",
+    a: "<!-- -->",
+    b: "# comment",
+    c: "// comment",
+    d: "** comment **",
+    correct: "c"
+},
+{
+    question: "Which HTML tag is the largest heading?",
+    a: "<h6>",
+    b: "<heading>",
+    c: "<head>",
+    d: "<h1>",
+    correct: "d"
+},
+{
+    question: "Which CSS property changes background color?",
+    a: "bgcolor",
+    b: "background",
+    c: "background-color",
+    d: "color",
+    correct: "c"
+},
+{
+    question: "What is DOM?",
+    a: "Document Object Model",
+    b: "Data Object Management",
+    c: "Document Order Method",
+    d: "Display Object Model",
+    correct: "a"
+},
+{
+    question: "Which loop runs at least once?",
+    a: "for",
+    b: "while",
+    c: "do...while",
+    d: "foreach",
+    correct: "c"
+},
+{
+    question: "Which array method adds an item to the end?",
+    a: "push()",
+    b: "pop()",
+    c: "shift()",
+    d: "unshift()",
+    correct: "a"
+},
+{
+    question: "Which method removes the last array element?",
+    a: "push()",
+    b: "shift()",
+    c: "splice()",
+    d: "pop()",
+    correct: "d"
+},
+{
+    question: "JavaScript is a ___ language.",
+    a: "Programming",
+    b: "Markup",
+    c: "Database",
+    d: "Styling",
+    correct: "a"
+},
+{
+    question: "Which keyword creates a function?",
+    a: "method",
+    b: "function",
+    c: "func",
+    d: "define",
+    correct: "b"
+},
+{
+    question: "Which HTML element contains metadata?",
+    a: "<body>",
+    b: "<footer>",
+    c: "<head>",
+    d: "<main>",
+    correct: "c"
+},
+{
+    question: "Which CSS property makes text bold?",
+    a: "font-weight",
+    b: "font-bold",
+    c: "text-bold",
+    d: "weight",
+    correct: "a"
+},
+{
+    question: "Which value centers text?",
+    a: "middle",
+    b: "center",
+    c: "left",
+    d: "justify",
+    correct: "b"
+},
+{
+    question: "Which method converts JSON string to object?",
+    a: "JSON.stringify()",
+    b: "JSON.convert()",
+    c: "JSON.parse()",
+    d: "JSON.object()",
+    correct: "c"
+},
+{
+    question: "Which symbol starts a CSS class selector?",
+    a: "#",
+    b: ".",
+    c: "@",
+    d: "$",
+    correct: "b"
+},
+{
+    question: "Which event occurs on button click?",
+    a: "onchange",
+    b: "onhover",
+    c: "onclick",
+    d: "onfocus",
+    correct: "c"
+},
+{
+    question: "Which HTML tag creates a list item?",
+    a: "<li>",
+    b: "<ul>",
+    c: "<ol>",
+    d: "<list>",
+    correct: "a"
+},
+{
+    question: "Which company developed React?",
+    a: "Google",
+    b: "Meta",
+    c: "Microsoft",
+    d: "Amazon",
+    correct: "b"
+},
+{
+    question: "What does API stand for?",
+    a: "Application Programming Interface",
+    b: "Advanced Program Interface",
+    c: "Application Process Integration",
+    d: "Applied Program Internet",
+    correct: "a"
+},
+{
+    question: "Which keyword stops a loop?",
+    a: "stop",
+    b: "exit",
+    c: "break",
+    d: "return",
+    correct: "c"
+},
+{
+    question: "Which operator means NOT equal?",
+    a: "!=",
+    b: "<>",
+    c: "!==",
+    d: "Both A and C",
+    correct: "d"
+},
+{
+    question: "Which tag creates a table row?",
+    a: "<td>",
+    b: "<th>",
+    c: "<tr>",
+    d: "<table-row>",
+    correct: "c"
+},
+{
+    question: "Which method rounds a number?",
+    a: "Math.floor()",
+    b: "Math.round()",
+    c: "Math.random()",
+    d: "Math.max()",
+    correct: "b"
+},
+{
+    question: "Which CSS property creates rounded corners?",
+    a: "corner-radius",
+    b: "border-style",
+    c: "border-radius",
+    d: "radius",
+    correct: "c"
+},
+{
+    question: "Which method joins array elements?",
+    a: "concat()",
+    b: "join()",
+    c: "merge()",
+    d: "append()",
+    correct: "b"
+},
+{
+    question: "Which HTML tag creates a form?",
+    a: "<input>",
+    b: "<form>",
+    c: "<fieldset>",
+    d: "<label>",
+    correct: "b"
+},
+{
+    question: "Which CSS property controls spacing inside an element?",
+    a: "margin",
+    b: "padding",
+    c: "gap",
+    d: "space",
+    correct: "b"
+},
+{
+    question: "Which JS function shows an alert box?",
+    a: "message()",
+    b: "prompt()",
+    c: "alert()",
+    d: "confirm()",
+    correct: "c"
+},
+{
+    question: "Which operator means AND?",
+    a: "&&",
+    b: "||",
+    c: "!",
+    d: "&",
+    correct: "a"
+},
+{
+    question: "Which operator means OR?",
+    a: "&&",
+    b: "||",
+    c: "!",
+    d: "|",
+    correct: "b"
+},
+{
+    question: "Which method finds array length?",
+    a: "size",
+    b: "count",
+    c: "length",
+    d: "items",
+    correct: "c"
+},
+{
+    question: "Which HTML tag creates a line break?",
+    a: "<break>",
+    b: "<br>",
+    c: "<lb>",
+    d: "<newline>",
+    correct: "b"
+},
+{
+    question: "Which CSS property changes element width?",
+    a: "size",
+    b: "height",
+    c: "length",
+    d: "width",
+    correct: "d"
+},
+{
+    question: "Which keyword declares a constant?",
+    a: "let",
+    b: "var",
+    c: "const",
+    d: "fixed",
+    correct: "c"
+},
+{
+    question: "Which method removes first array item?",
+    a: "shift()",
+    b: "pop()",
+    c: "splice()",
+    d: "delete()",
+    correct: "a"
+},
+{
+    question: "What does SQL stand for?",
+    a: "Structured Query Language",
+    b: "Simple Query Language",
+    c: "Standard Question Language",
+    d: "System Query Logic",
+    correct: "a"
+},
+{
+    question: "Which symbol is used for template literals?",
+    a: "'",
+    b: "\"",
+    c: "`",
+    d: "~",
+    correct: "c"
+},
+const moreQuizData = [
+{
+    question: "Which HTML tag is used to create an unordered list?",
+    a: "<ol>",
+    b: "<ul>",
+    c: "<li>",
+    d: "<list>",
+    correct: "b"
+},
+{
+    question: "Which HTML attribute specifies an image path?",
+    a: "href",
+    b: "src",
+    c: "link",
+    d: "alt",
+    correct: "b"
+},
+{
+    question: "Which HTML input type hides entered text?",
+    a: "email",
+    b: "number",
+    c: "password",
+    d: "hidden",
+    correct: "c"
+},
+{
+    question: "Which HTML tag is used for navigation links?",
+    a: "<nav>",
+    b: "<menu>",
+    c: "<section>",
+    d: "<header>",
+    correct: "a"
+},
+{
+    question: "Which HTML element is used to play video?",
+    a: "<media>",
+    b: "<movie>",
+    c: "<video>",
+    d: "<play>",
+    correct: "c"
+},
+{
+    question: "Which CSS property changes the font family?",
+    a: "font-type",
+    b: "font-family",
+    c: "text-family",
+    d: "family",
+    correct: "b"
+},
+{
+    question: "Which CSS property aligns text?",
+    a: "align",
+    b: "text-position",
+    c: "text-align",
+    d: "font-align",
+    correct: "c"
+},
+{
+    question: "Which CSS property adds shadow to text?",
+    a: "box-shadow",
+    b: "text-shadow",
+    c: "shadow",
+    d: "font-shadow",
+    correct: "b"
+},
+{
+    question: "Which CSS property controls element transparency?",
+    a: "opacity",
+    b: "visibility",
+    c: "display",
+    d: "transparent",
+    correct: "a"
+},
+{
+    question: "Which CSS value hides an element but keeps its space?",
+    a: "display:none",
+    b: "opacity:0",
+    c: "visibility:hidden",
+    d: "hidden",
+    correct: "c"
+},
+{
+    question: "Which CSS property changes the mouse cursor?",
+    a: "mouse",
+    b: "cursor",
+    c: "pointer",
+    d: "hover",
+    correct: "b"
+},
+{
+    question: "Which CSS property controls the stacking order?",
+    a: "index",
+    b: "z-index",
+    c: "layer",
+    d: "stack",
+    correct: "b"
+},
+{
+    question: "Which CSS property makes an element flexible?",
+    a: "display:flex",
+    b: "display:block",
+    c: "display:inline",
+    d: "position:flex",
+    correct: "a"
+},
+{
+    question: "Which CSS property creates space outside an element?",
+    a: "padding",
+    b: "margin",
+    c: "gap",
+    d: "spacing",
+    correct: "b"
+},
+{
+    question: "Which CSS property changes border color?",
+    a: "border-style",
+    b: "border-width",
+    c: "border-color",
+    d: "color",
+    correct: "c"
+},
+{
+    question: "Which JavaScript method selects an element by ID?",
+    a: "getElement()",
+    b: "queryID()",
+    c: "getElementById()",
+    d: "selectById()",
+    correct: "c"
+},
+{
+    question: "Which JavaScript method selects the first matching CSS selector?",
+    a: "querySelector()",
+    b: "getSelector()",
+    c: "selectOne()",
+    d: "find()",
+    correct: "a"
+},
+{
+    question: "Which JavaScript method selects all matching elements?",
+    a: "queryAll()",
+    b: "querySelectorAll()",
+    c: "getAll()",
+    d: "findAll()",
+    correct: "b"
+},
+{
+    question: "Which keyword is used to create a class in JavaScript?",
+    a: "object",
+    b: "class",
+    c: "Class",
+    d: "create",
+    correct: "b"
+},
+{
+    question: "Which keyword inherits a class?",
+    a: "extends",
+    b: "inherits",
+    c: "super",
+    d: "this",
+    correct: "a"
+},
+{
+    question: "Which object represents the current webpage?",
+    a: "window",
+    b: "screen",
+    c: "document",
+    d: "navigator",
+    correct: "c"
+},
+{
+    question: "Which object represents the browser window?",
+    a: "document",
+    b: "window",
+    c: "browser",
+    d: "screen",
+    correct: "b"
+},
+{
+    question: "Which JavaScript method removes whitespace?",
+    a: "trim()",
+    b: "removeSpace()",
+    c: "strip()",
+    d: "clean()",
+    correct: "a"
+},
+{
+    question: "Which JavaScript method converts text to uppercase?",
+    a: "toUpper()",
+    b: "upperCase()",
+    c: "toUpperCase()",
+    d: "uppercase()",
+    correct: "c"
+},
+{
+    question: "Which JavaScript method converts text to lowercase?",
+    a: "toLowerCase()",
+    b: "lowerCase()",
+    c: "smallCase()",
+    d: "toSmall()",
+    correct: "a"
+},
+{
+    question: "Which method checks if an array contains a value?",
+    a: "has()",
+    b: "contains()",
+    c: "includes()",
+    d: "find()",
+    correct: "c"
+},
+{
+    question: "Which method converts an object to JSON?",
+    a: "JSON.parse()",
+    b: "JSON.stringify()",
+    c: "JSON.object()",
+    d: "JSON.encode()",
+    correct: "b"
+},
+{
+    question: "Which operator is the strict equality operator?",
+    a: "==",
+    b: "=",
+    c: "===",
+    d: "!==",
+    correct: "c"
+},
+{
+    question: "Which keyword refers to the current object?",
+    a: "self",
+    b: "this",
+    c: "current",
+    d: "me",
+    correct: "b"
+},
+{
+    question: "Which function converts a string to an integer?",
+    a: "parseInt()",
+    b: "Number()",
+    c: "parseFloat()",
+    d: "Integer()",
+    correct: "a"
+},
+{
+    question: "Which function converts a string to a decimal number?",
+    a: "parseFloat()",
+    b: "parseInt()",
+    c: "NumberInt()",
+    d: "Decimal()",
+    correct: "a"
+},
+{
+    question: "Which method returns the current date?",
+    a: "Date.now()",
+    b: "new Date()",
+    c: "today()",
+    d: "currentDate()",
+    correct: "b"
+},
+{
+    question: "Which event occurs when the page finishes loading?",
+    a: "onclick",
+    b: "onload",
+    c: "onready",
+    d: "onstart",
+    correct: "b"
+},
+{
+    question: "Which event occurs when a key is pressed?",
+    a: "onmouse",
+    b: "onkeypress",
+    c: "onclick",
+    d: "onscroll",
+    correct: "b"
+},
+{
+    question: "Which HTML tag is used for a button?",
+    a: "<input>",
+    b: "<button>",
+    c: "<click>",
+    d: "<btn>",
+    correct: "b"
+},
+{
+    question: "Which HTML tag is used to create a checkbox?",
+    a: "<checkbox>",
+    b: "<input type='checkbox'>",
+    c: "<check>",
+    d: "<option>",
+    correct: "b"
+},
+{
+    question: "Which HTML attribute makes a field required?",
+    a: "validate",
+    b: "required",
+    c: "mandatory",
+    d: "needed",
+    correct: "b"
+},
+{
+    question: "Which HTML tag is used for line separation?",
+    a: "<hr>",
+    b: "<line>",
+    c: "<separator>",
+    d: "<br>",
+    correct: "a"
+},
+{
+    question: "Which CSS property controls line spacing?",
+    a: "letter-spacing",
+    b: "line-height",
+    c: "spacing",
+    d: "height",
+    correct: "b"
+},
+{
+    question: "Which CSS property changes list bullets?",
+    a: "list-style",
+    b: "bullet-style",
+    c: "list-type",
+    d: "marker",
+    correct: "a"
+},
+{
+    question: "Which CSS property changes the order of flex items?",
+    a: "position",
+    b: "order",
+    c: "arrange",
+    d: "index",
+    correct: "b"
+},
+{
+    question: "Which JavaScript loop iterates over array values?",
+    a: "for...in",
+    b: "for...of",
+    c: "while",
+    d: "loop",
+    correct: "b"
+},
+{
+    question: "Which loop iterates over object keys?",
+    a: "for...of",
+    b: "for...in",
+    c: "while",
+    d: "foreach",
+    correct: "b"
+},
+{
+    question: "Which array method creates a new array?",
+    a: "map()",
+    b: "push()",
+    c: "pop()",
+    d: "shift()",
+    correct: "a"
+},
+{
+    question: "Which array method filters elements?",
+    a: "find()",
+    b: "filter()",
+    c: "sort()",
+    d: "slice()",
+    correct: "b"
+},
+{
+    question: "Which array method sorts elements?",
+    a: "order()",
+    b: "sort()",
+    c: "arrange()",
+    d: "rank()",
+    correct: "b"
+},
+{
+    question: "Which method reverses an array?",
+    a: "flip()",
+    b: "reverse()",
+    c: "invert()",
+    d: "backward()",
+    correct: "b"
+},
+{
+    question: "Which method removes part of an array?",
+    a: "slice()",
+    b: "splice()",
+    c: "cut()",
+    d: "remove()",
+    correct: "b"
+},
+{
+    question: "Which CSS layout system is one-dimensional?",
+    a: "Grid",
+    b: "Flexbox",
+    c: "Table",
+    d: "Float",
+    correct: "b"
+},
+{
+    question: "Which CSS layout system is two-dimensional?",
+    a: "Flexbox",
+    b: "Float",
+    c: "Grid",
+    d: "Inline",
+    correct: "c"
+}
+];
